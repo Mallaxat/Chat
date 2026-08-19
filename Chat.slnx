@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path="TZ.txt" />
+  </Folder>
+  <Project Path="Chat.Common/Chat.Common.csproj" />
+  <Project Path="Chat.Client/Chat.Client.csproj" Id="c3bdbd3b-c93e-4d8f-af76-27b13f082e7c" />
+  <Project Path="Server/Server.csproj" Id="15a380eb-074e-448c-ab18-d185b92e1360" />
+</Solution>
